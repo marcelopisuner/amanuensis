@@ -32,9 +32,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/marcelopisuner/amanuensis-python"
-Repository = "https://github.com/marcelopisuner/amanuensis-python"
-Issues = "https://github.com/marcelopisuner/amanuensis-python/issues"
+Homepage = "https://github.com/marcelopisuner/amanuensis"
+Repository = "https://github.com/marcelopisuner/amanuensis"
+Issues = "https://github.com/marcelopisuner/amanuensis/issues"
 
 [project.optional-dependencies]
 # HEIC photos (iPhone) without macOS's own converter

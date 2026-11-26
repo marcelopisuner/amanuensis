@@ -1,8 +1,8 @@
 # amanuensis
 
-[![tests](https://github.com/marcelopisuner/amanuensis-python/actions/workflows/tests.yml/badge.svg)](https://github.com/marcelopisuner/amanuensis-python/actions/workflows/tests.yml) [![Project Status: WIP – Initial development is in progress, but there has not yet been a stable, usable release suitable for the public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
+[![tests](https://github.com/marcelopisuner/amanuensis/actions/workflows/tests.yml/badge.svg)](https://github.com/marcelopisuner/amanuensis/actions/workflows/tests.yml) [![Project Status: WIP – Initial development is in progress, but there has not yet been a stable, usable release suitable for the public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
 
-Beta: details may change before 1.0; please [report](https://github.com/marcelopisuner/amanuensis-python/issues) anything that looks wrong.
+Beta: details may change before 1.0; please [report](https://github.com/marcelopisuner/amanuensis/issues) anything that looks wrong.
 
 **Turn photographs and scans of historical documents into data, from Python.**
 
@@ -19,9 +19,6 @@ it prepares the images, sends one page at a time, checks every reply against
 your codebook, keeps track of the cost, saves every page as it arrives (so a
 run that stops can resume without paying twice), writes the results, and
 measures accuracy against your own transcription of a few pages.
-
-There is also an R version, with the same workflow:
-[amanuensis for R](https://github.com/marcelopisuner/amanuensis-r).
 
 ## Install
 
@@ -382,9 +379,9 @@ Every function has its own help, with all its options: for example
 ## Problems and questions
 
 Please open an issue at
-<https://github.com/marcelopisuner/amanuensis-python/issues>: say what you
+<https://github.com/marcelopisuner/amanuensis/issues>: say what you
 ran, what you expected, and the message you got. Never paste your key.
 
 ## License
 
-MIT, © 2026 Marcelo Pi-Suñer. See [LICENSE](https://github.com/marcelopisuner/amanuensis-python/blob/main/LICENSE).
+MIT, © 2026 Marcelo Pi-Suñer. See [LICENSE](https://github.com/marcelopisuner/amanuensis/blob/main/LICENSE).
