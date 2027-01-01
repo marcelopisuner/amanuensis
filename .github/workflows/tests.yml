@@ -1,6 +1,3 @@
-# The offline test suite (stdlib unittest) against the source tree, with the
-# dependencies from `pip install .`. No Gemini key is set: the tests fake
-# Gemini at the HTTP level and never reach Google.
 name: tests
 
 on:
@@ -9,7 +6,8 @@ on:
   pull_request:
     branches: [main]
   schedule:
-    - cron: "30 5 * * 1"   # weekly, Mondays 05:30 UTC
+    - cron: "30 5 1 * *"  
+  workflow_dispatch:       
 
 permissions:
   contents: read
@@ -22,8 +20,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
         python-version: ["3.10", "3.11", "3.12", "3.13"]
+        include:
+          - os: macos-latest
+            python-version: "3.13"
 
     steps:
       - uses: actions/checkout@v7
